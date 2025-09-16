@@ -1,0 +1,7 @@
+beautifulsoup4
+Flask
+Flask-Cors
+gunicorn
+groq
+requests
+python-dotenv
